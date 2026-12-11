@@ -16,13 +16,13 @@ export interface ReleaseInfo {
 }
 
 export const CURRENT_RELEASE: ReleaseInfo = {
-  version: "2026.12.11-1223",
-  tag: "v2026.12.11-1223",
+  version: "2026.12.11-1251",
+  tag: "v2026.12.11-1251",
   date: "December 11, 2026",
   fileName: "PokeSphere.apk",
   downloadUrl: "/downloads/PokeSphere.apk",
   fileSize: "22.7 MB",
-  sha256: "B33BE52DEB85004A57CDACF7545FE04A405F1941E56D15E1E877FE8DCE8FCA96",
+  sha256: "433FBFFDFC63D31A805A0F4BDDF39694F4B6A6BA3D9F70ADD0DD923D6DF292A5",
   minAndroid: "Android 10 (API 29) to Android 15",
   targetArchitecture: "ARM64-v8a",
   testedGameVersion: "Pokémon GO 0.345.x - 0.355.x",
